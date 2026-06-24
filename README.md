@@ -1,6 +1,6 @@
 # sql-query-tagger
 
-Static SQL query classifier and injection-risk analyzer for all Amazon RDS database engines.
+Static SQL query classifier and injection-risk analyzer for all RDS database engines.
 
 `sql-query-tagger` parses a SQL query string and tells you:
 - **Query type**: DDL, DML, DQL, DCL, TCL, UTILITY, PROCEDURAL, ADMIN, or UNKNOWN

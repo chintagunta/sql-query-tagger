@@ -1,0 +1,25 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "sql-query-tagger"
+version = "0.1.0"
+description = "Static SQL query classifier and injection-risk analyzer for all Amazon RDS database engines"
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.9"
+dependencies = ["sqlglot>=23.0.0"]
+
+[project.urls]
+Source = "https://github.com/chintagunta/sql-query-tagger"
+Issues = "https://github.com/chintagunta/sql-query-tagger/issues"
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+    "pytest-cov>=7.1.0",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["sql_query_tagger"]

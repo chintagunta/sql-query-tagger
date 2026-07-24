@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "sql-query-tagger"
-version = "0.1.0"
+version = "0.1.1"
 description = "Static SQL query classifier and injection-risk analyzer for all Amazon RDS database engines"
 readme = "README.md"
 license = "Apache-2.0"
@@ -19,6 +19,11 @@ Issues = "https://github.com/chintagunta/sql-query-tagger/issues"
 dev = [
     "pytest>=7.0.0",
     "pytest-cov>=7.1.0",
+]
+docs = [
+    "sphinx>=7.0.0",
+    "sphinx-rtd-theme>=2.0.0",
+    "myst-parser>=2.0.0",
 ]
 
 [tool.hatch.build.targets.wheel]
